@@ -6,6 +6,8 @@ Desenvolvo sistemas web com Node.js, React e Python. Sou formado em Engenharia d
 
 Espírito Santo do Pinhal, SP
 
+**[Ver portfólio](https://filipibiazoto.github.io/meu-portifolio/)** | [LinkedIn](https://www.linkedin.com/in/filipi-biazoto) | [E-mail](mailto:lipicbiazoto@hotmail.com)
+
 ## Tecnologias
 
 | Área | Ferramentas |
